@@ -25,16 +25,16 @@
                 <span data-lucide="plus" id="plus"></span>
             </div>
         </div>
-        <div id="edit_menu" class="visible">
+        <!-- <div id="edit_menu">
             <div id="scheletro">
                 <input type="text" placeholder="Title..." spellcheck="false" id="title_inp">
                 <textarea placeholder="Your text here..." class="card" spellcheck="false"></textarea>
                 <div id="buttons">
-                    <button id="undo_btn">Undo</button>
+                    <button id="undo_btn" onclick="document.getElementById('edit_menu').classList.remove('visible')">Undo</button>
                     <button id="save_btn">Save</button>
                 </div>
             </div>
-        </div>
+        </div> -->
     </body>
     <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
     <script src="pre-built/theme-switch.js"></script>
