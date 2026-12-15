@@ -1,4 +1,5 @@
 const container = document.getElementById('container')
+const action_bar = document.getElementById('action-bar')
 
 class memo{
     static count = 0
@@ -20,7 +21,9 @@ class memo{
     }
 }
 
-el=new memo('#fababa','fsfser hehe hdgdggvvgfdgeh')
-ol=new memo('#bafaf5','hrehr ewg')
+el=new memo('#fababa','hdgdggvvgfdgeh')
+ol=new memo('#bafaf5','hrr ewg')
+al=new memo('#170744','wgwrwrwwww ewg')
 container.append(el.html())
 container.append(ol.html())
+container.append(al.html())
