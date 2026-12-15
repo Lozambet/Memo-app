@@ -1,0 +1,31 @@
+.card{
+    background-color: color-mix(in srgb, var(--fg-color) 8%, #ffff0000);
+    aspect-ratio: 4/3;
+    border-radius: 24px;
+    margin: 20px auto;
+    padding: 16px;
+    outline: none;
+    caret-color: var(--fg-color);
+    color: var(--fg-color);
+    font-size: medium;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    /* justify-content: stretch; */
+}
+.memo{
+    height: 120px;
+    width: 160px;
+    border-radius: 16px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.memo h4{
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-clamp: 2;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    text-overflow:ellipsis;
+    text-transform: capitalize;
+}
