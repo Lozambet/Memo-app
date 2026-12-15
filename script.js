@@ -22,7 +22,7 @@ class memo{
 }
 
 el=new memo('#fababa','hdgdggvvgfdgeh')
-ol=new memo('#bafaf5','hrr ewg')
+ol=new memo('#bafaf5','hrr ewgrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr')
 al=new memo('#170744','wgwrwrwwww ewg')
 container.append(el.html())
 container.append(ol.html())
